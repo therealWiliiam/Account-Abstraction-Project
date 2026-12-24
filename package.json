@@ -1,0 +1,22 @@
+{
+  "name": "zksync-account-abstraction",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "dotenv": "^16.4.5",
+    "ethers": "6",
+    "fs-extra": "^11.2.0",
+    "typescript": "^7.0.2",
+    "zksync-ethers": "^6.8.0"
+  },
+  "scripts": {
+    "encryptKey": "ts-node javascript-scripts/EncryptKey.ts",
+    "deploy": "yarn compile && ts-node javascript-scripts/DeployZkMinimal.ts",
+    "sendTx": "ts-node javascript-scripts/SendAATx.ts",
+    "compile": "forge build --zksync"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}
